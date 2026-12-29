@@ -1,0 +1,6 @@
+{
+  "name": "VitalStat Solutions",
+  "description": "Biostatistics, Monitoring & Evaluation, and Public Health Data Analytics for NGOs and health programs in Lira, Northern Uganda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

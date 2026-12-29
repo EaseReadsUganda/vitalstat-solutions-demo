@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-brand: #0A8585;
+  --color-brand-dark: #076666;
+  --color-brand-deep: #065757;
+  --color-mint-bg: #ECF6F6;
+  --color-mint-card: #EFF6F6;
+  --color-mint-border: #D8E7E7;
+  --color-ink: #1C2323;
+  --color-muted: #5C6B6B;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature delicate mint architectural grid backdrop matching the hero & integrations band */
+.bg-mint-grid {
+  background-color: #EDF7F7;
+  background-image:
+    linear-gradient(to right, rgba(10, 133, 133, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 133, 133, 0.065) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-mint-grid-subtle {
+  background-color: #EEF7F7;
+  background-image:
+    linear-gradient(to right, rgba(10, 133, 133, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 133, 133, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Soft luminous radial teal atmosphere overlays */
+.hero-atmosphere {
+  background:
+    radial-gradient(ellipse 42% 52% at 96% 24%, rgba(16, 163, 163, 0.24) 0%, rgba(16, 163, 163, 0.08) 45%, transparent 72%),
+    radial-gradient(ellipse 38% 45% at 50% 42%, rgba(10, 133, 133, 0.09) 0%, transparent 70%),
+    radial-gradient(ellipse 32% 45% at 8% 78%, rgba(10, 133, 133, 0.11) 0%, transparent 68%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
